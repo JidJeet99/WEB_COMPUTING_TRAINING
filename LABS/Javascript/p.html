@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JIDNESH</h1>
+    <button id="btn">Click Me</button>
+    <br>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Adipisci minus optio praesentium, corporis repudiandae voluptas vel autem, vitae incidunt et tenetur, atque dolores. Nemo, veritatis molestiae numquam architecto maiores dolores?</p>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aperiam quia fuga modi minima recusandae natus error! Voluptatibus sint at odio ipsa sed illum consequuntur veritatis rem. Ex doloribus architecto impedit.</p>
+    <script>
+        let btn = document.getElementById("btn");
+        btn.addEventListener("click", function() {
+            const para = document.querySelectorAll("p");
+            para.forEach(function(paragraph){
+               paragraph.style.backgroundColor = "red"; 
+            });
+        });
+        
+    </script>
+</body>
+</html>

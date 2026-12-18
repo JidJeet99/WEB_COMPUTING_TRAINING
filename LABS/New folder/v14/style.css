@@ -1,0 +1,17 @@
+div.container {
+    height: 200px;
+    width: 300px;
+    background-color: teal;
+    border: 2px solid saddlebrown;
+    animation: move 3s linear infinite alternate;
+}
+
+@keyframes move {
+    from {
+        transform: translateX(0px);
+    }
+
+    to {
+        transform: translateX(300px);
+    }
+}

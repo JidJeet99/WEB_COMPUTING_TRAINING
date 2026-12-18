@@ -1,0 +1,38 @@
+h1 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: underline;
+    border-style: dotted;
+}
+
+#p1 {
+    font-family: Federant, monospace;
+    font-style: oblique;
+    border-style: double;
+    border-color: violet;
+}
+
+#p2 {
+    font-family: serif;
+    font-weight: bold;
+    border: 2px dotted yellowgreen;
+    border-image: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet) 1;
+}
+
+#p3 {
+    font-family: fantasy;
+    font-size: 27px;
+    border-right: 4px solid red;
+    border-left: 3px dotted blue;
+    border-top: 2px dashed green;
+    border-bottom: 1px groove purple;
+}
+
+body {
+    /* background-image: linear-gradient(240deg, #d8e2dc, #9db4c0, #5c6b73, #253237); */
+    background-image: url('image3.png');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    color: beige;
+}

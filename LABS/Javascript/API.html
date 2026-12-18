@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Random User</h1>
+    <button id="btn">Get Random User</button>
+    <div id="User_Details">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex voluptatem, voluptas labore possimus quaerat numquam? Dolor, quos? Quas quisquam nemo modi quaerat? Voluptatum fugit facilis tempore, aperiam recusandae velit sed.</p>
+
+    </div>
+    <script>
+        let btn = document.getElementById("btn");
+        let User_Details = document.getElementById("User_Details");
+        btn.addEventListener("click", function() {
+            fetch("https://randomuser.me/api/")
+            .then((response) => response.json())
+            .then((data) => {
+                let user = data.results[0];
+                let userDetails = `
+                    <p>Name: ${user.name.first} ${user.name.last}</p>
+                    <p>Email: ${user.email}</p>
+                    <p>Location: ${user.location.city}, ${user.location.country}</p>
+                `;
+                User_Details.innerHTML = userDetails;
+            })
+            .catch((error) => {
+                console.error("Error fetching user data:", error);
+            });
+        });
+    </script>
+</body>
+</html>

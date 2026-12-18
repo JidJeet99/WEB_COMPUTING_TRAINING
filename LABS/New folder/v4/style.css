@@ -1,0 +1,55 @@
+body {
+    background-color: #7892B0;
+}
+
+h1 {
+    background-color: #4fa570;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* #p1 {
+    color: purple
+}
+
+#p2 {
+    color: lavender
+}
+
+#p3 {
+    color: yellow
+}
+
+#p4 {
+    color: orangered
+} */
+.odd {
+    color: rgb(72, 27, 124);
+    font-family: cursive;
+}
+
+.even {
+    color: yellow;
+    font-family: fantasy;
+}
+
+div>p:first-child{
+    color: white;
+    font-family: sans-serif;
+}
+h3#h3{
+    font-size: 24px;
+}
+h3.h4{
+    color: rgb(190, 68, 115);
+}
+
+/* div>p:nth-child(2){
+    color: violet;
+} */
+
+div>p:nth-of-type(even){
+    color: violet;
+}
+div>p:nth-of-type(odd){
+    color: yellow;
+}

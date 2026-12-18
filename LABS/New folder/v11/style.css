@@ -1,0 +1,19 @@
+:root {
+    --primarycolor: tan;
+    --secondarycolor: teal;
+    --font-size: 25px;
+}
+
+body {
+    background-color: var(--primarycolor);
+}
+
+h1 {
+    color: var(--secondarycolor);
+}
+
+p {
+    font-size: var(--font-size);
+    --font-family:fantasy;
+    font-family: var(--font-family);
+}

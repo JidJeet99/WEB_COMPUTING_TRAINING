@@ -1,0 +1,43 @@
+body {
+    background-color:chocolate
+}
+h1{
+    color: yellowgreen;
+}
+h2{
+    color: darkblue;
+}
+#p1{
+    color:white;
+}
+#p2{
+    color:black;
+}
+#p3{
+    color: brown;
+}
+#p4{
+    color: darkgrey;
+}
+.odd{
+    background-color: cornsilk;
+    font-family:fantasy
+}
+.even{
+    background-color: lightblue;
+    font-family: cursive;
+}
+div>p:first-child{
+    background-color: turquoise;
+    color: black;
+    font-family: sans-serif;
+}
+h3{
+    color: white;
+}
+
+div>p:nth-child(even){
+    background-color: darkorange;
+    color:red;
+    font-family: monospace;
+}

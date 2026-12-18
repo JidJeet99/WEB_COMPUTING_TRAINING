@@ -1,0 +1,24 @@
+:root {
+    body {
+        --primarycolor: tan;
+        --secondarycolor: teal;
+        --h1font-size: 25px;
+    }
+}
+
+body {
+    background-color: var(--primarycolor);
+    font-size: var(--h1font-size);
+}
+
+@media(max-width:600px) {
+    :root {
+        h1 {
+            font-size: 30px;
+        }
+
+        body {
+            background-color: salmon;
+        }
+    }
+}

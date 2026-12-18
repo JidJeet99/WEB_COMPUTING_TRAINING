@@ -1,0 +1,35 @@
+div {
+    width: 250px;
+    height: 130px;
+    background-color: salmon;
+    border: 3px solid rosybrown;
+    animation-name: animation1;
+    animation-duration: 3s;
+    color: yellowgreen;
+    font-family: cursive;
+    animation-iteration-count: 4;
+}
+
+.button {
+    display: inline-block;
+    padding: 1em;
+    background-color: #79BD9A;
+    text-decoration: none;
+    color: white;
+}
+
+.button:hover {
+    background-color: #5ca07e;
+    transform: scale(1.08);
+    animation: pulse 1s;
+}
+
+@keyframes animation1 {
+    from {
+        background-color: salmon;
+    }
+
+    to {
+        background-color: blueviolet;
+    }
+}

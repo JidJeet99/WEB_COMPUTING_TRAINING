@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+
+<body>
+    <h1>
+        HTML Forms...!
+    </h1>
+    <p>
+        Form using HTML5
+    </p>
+    <hr>
+    <h2>
+        1. Basic form labels and input types
+    </h2>
+    <form action="https://www.w3schools.com/action_page.php" method="post">
+        <label for="fname">First name:</label>
+        <input type="text" id="fname" name="fname" placeholder="Enter your first name"><br><br>
+
+        <label for="mname">Middle name:</label>
+        <input type="text" id="mname" name="mname" placeholder="Enter your middle name"><br><br>
+
+        <label for="lname">Last name:</label>
+        <input type="text" id="lname" name="lname" placeholder="Enter your last names"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" name="pass"><br><br>
+
+        <label for="tel">Telephone :</label>
+        <input type="tel" id="tel" name="tel"><br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age"><br><br>
+
+        <label for="url">URL</label>
+        <input type="url" id="url" name="url"><br><br>
+
+        <label for="dob">DOB</label>
+        <input type="date" id="dob" name="dob"><br><br>
+
+        <label for="time">Preferred Time</label>
+        <input type="time" id="time" name="time"><br><br>
+
+        <label for="dlt">Date n Time</label>
+        <input type="datetime-local" id="dlt" name="dlt"><br><br>
+
+        <label for="month">Month</label>
+        <input type="month" id="month" name=" month"><br><br>
+
+        <label for="week">Week</label>
+        <input type="week" id="week" name="week"><br><br>
+
+        <p><b>Select ur subjects -</b></p>
+
+        <label for="HTML">HTML</label>
+        <input type="checkbox" id="interest" name="cb1" value="HTML"><br>
+
+        <label for="HTML">CSS</label>
+        <input type="checkbox" id="interest" name="cb2" value="CSS"><br>
+
+        <label for="HTML">JavaScript</label>
+        <input type="checkbox" id="interest" name="cb3" value="JavaScript"><br><br>
+
+        <label for="gender">Select Gender -</label><br>
+
+        <input type="radio" id="gender1" name="gender1" value="Male"> Male<br>
+        <input type="radio" id="gender2" name="gender2" value="Female">Female<br><br>
+
+        <select name="" id="cars">
+
+            <option>Select 1 option</option>
+            <option value="Volvo">Volvo</option>
+            <option value="BMW">BMW</option>
+            <option value="Mercedes">Mercedes</option>
+            <option value="Audi">Audi</option>
+        </select><br><br>
+
+        <select name="tech" id="tech">
+            <optgroup label="Front-End">
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="javascript">JavaScript</option>
+            </optgroup>
+
+            <optgroup label="Back-End">
+                <option value="python">Python</option>
+                <option value="java">Java</option>
+                <option value="node.js">Node.js</option>
+            </optgroup>
+        </select><br><br>
+
+        <label for="txt">Feedback</label><br>
+        <textarea cols="20" rows="5" placeholder="Plz provide ur feedback">
+        </textarea><br><br>
+
+        <input type="submit" value="Submit">
+
+        <input type="reset" value="Reset">
+
+    </form>
+    <form action="" enctype="multipart/form-data"><br>
+        <label for="f1">Upload ur file here</label><br>
+        <input type="file" id="f1" name="f1" accept=".png, .jpg"><br><br>
+
+        <label for="f1">Upload ur files here</label><br>
+        <input type="file" id="f1" name="f1" accept="image/*,.pdf"><br><br>
+
+        <input type="color" id="color" name="color" value="#130627"><br><br>
+
+        <input type="range" min="1" max="10" value="8"><br><br>
+
+        <label for="t2">This is a disabled input</label>
+        <input type="text" id="t1" name="t1" value="Hello" disabled><br><br>
+
+        <label for="t2">This is a readonly input</label>
+        <input type="text" id="t1" name="t1" value="Hello" readonly><br><br>
+    </form>
+</body>
+
+
+</html>
