@@ -1,0 +1,6 @@
+1. Create a AWS lamdba service
+2. Export the code on service
+3. Create a SNS service for Email on subscrpition
+4. check the service is working or not
+5. connect s3 bucket on lamdba sevice 
+6. the email service has started
