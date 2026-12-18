@@ -4,3 +4,5 @@
 4. check the service is working or not
 5. connect s3 bucket on lamdba sevice 
 6. the email service has started
+
+link of s3 bucket: http://jidneshwebpage.s3-website-ap-southeast-2.amazonaws.com/
